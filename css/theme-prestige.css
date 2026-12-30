@@ -219,16 +219,16 @@ p a, .prose a { text-decoration: underline; text-underline-offset: 3px; }
     width: 100%;
 }
 .ph-bar {
-    background: #fff;
-    border-bottom: 1px solid var(--ph-line);
+    background: var(--ph-ink);
+    border-bottom: 1px solid var(--ph-ink-3);
 }
 .ph-bar .container { min-height: 92px; }
-.ph-bar .logo img { display: block; height: 62px; width: auto; }
+.ph-bar .logo img { display: block; height: 70px; width: auto; }
 .ph-nav { gap: 2rem; }
 .ph-nav a {
     display: inline-block;
     padding: .35rem 0;
-    color: var(--ph-ink);
+    color: rgba(255, 255, 255, .88);
     font-size: .8rem;
     font-weight: 700;
     letter-spacing: .14em;
@@ -241,27 +241,28 @@ p a, .prose a { text-decoration: underline; text-underline-offset: 3px; }
     position: absolute;
     left: 0; right: 0; bottom: -4px;
     height: 2px;
-    background: var(--ph-brass);
+    background: var(--ph-brass-lt);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform .25s ease;
 }
 .ph-nav a:hover:after,
 .ph-nav a.active:after { transform: scaleX(1); }
-.ph-nav a.active { color: var(--ph-ink); }
+.ph-nav a:hover { color: #fff; }
+.ph-nav a.active { color: #fff; }
 .ph-phone {
-    color: var(--ph-ink);
+    color: #fff;
     font-weight: 700;
     text-decoration: none;
     font-size: .95rem;
     letter-spacing: .02em;
     white-space: nowrap;
 }
-.ph-phone i { color: var(--ph-brass); margin-right: .45rem; }
+.ph-phone i { color: var(--ph-brass-lt); margin-right: .45rem; }
 .ph-burger {
-    border: 1px solid var(--ph-line);
-    background: #fff;
-    color: var(--ph-ink);
+    border: 1px solid rgba(255, 255, 255, .3);
+    background: transparent;
+    color: #fff;
     width: 44px; height: 44px;
     display: inline-flex; align-items: center; justify-content: center;
 }
@@ -990,7 +991,7 @@ a.reset-btn,
     .container { padding-left: 1rem !important; padding-right: 1rem !important; }
     .ph-hero-copy, .ph-hero-sub { max-width: 100%; }
     .ph-bar .container { gap: .5rem; }
-    .ph-bar .logo img { height: 38px; }
+    .ph-bar .logo img { height: 44px; }
     .ph-nav { gap: 1rem; }
 }
 
@@ -1005,7 +1006,7 @@ a.reset-btn,
 
 @media (max-width: 575.98px) {
     .ph-bar .logo { margin: 0 0 0 .5rem; min-width: 0; flex: 1 1 auto; overflow: hidden; }
-    .ph-bar .logo img { height: 32px; max-width: 100%; width: auto; object-fit: contain; object-position: left center; }
+    .ph-bar .logo img { height: 38px; max-width: 100%; width: auto; object-fit: contain; object-position: left center; }
 }
 
 /* Reviews are published in full - never clamp or scroll a customer's words. */
