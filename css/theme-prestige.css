@@ -222,8 +222,9 @@ p a, .prose a { text-decoration: underline; text-underline-offset: 3px; }
     background: var(--ph-ink);
     border-bottom: 1px solid var(--ph-ink-3);
 }
-.ph-bar .container { min-height: 92px; }
-.ph-bar .logo img { display: block; height: 70px; width: auto; }
+.ph-bar .container { min-height: 120px; }
+.ph-bar .logo { margin: 0; padding: 0; }
+.ph-bar .logo img { display: block; height: 104px; width: auto; }
 .ph-nav { gap: 2rem; }
 .ph-nav a {
     display: inline-block;
@@ -267,8 +268,8 @@ p a, .prose a { text-decoration: underline; text-underline-offset: 3px; }
     display: inline-flex; align-items: center; justify-content: center;
 }
 @media (max-width: 991.98px) {
-    .ph-bar .container { min-height: 70px; }
-    .ph-bar .logo img { height: 44px; }
+    .ph-bar .container { min-height: 80px; }
+    .ph-bar .logo img { height: 52px; }
     .ph-topbar { font-size: .72rem; }
 }
 
@@ -991,7 +992,7 @@ a.reset-btn,
     .container { padding-left: 1rem !important; padding-right: 1rem !important; }
     .ph-hero-copy, .ph-hero-sub { max-width: 100%; }
     .ph-bar .container { gap: .5rem; }
-    .ph-bar .logo img { height: 44px; }
+    .ph-bar .logo img { height: 52px; }
     .ph-nav { gap: 1rem; }
 }
 
@@ -1006,7 +1007,7 @@ a.reset-btn,
 
 @media (max-width: 575.98px) {
     .ph-bar .logo { margin: 0 0 0 .5rem; min-width: 0; flex: 1 1 auto; overflow: hidden; }
-    .ph-bar .logo img { height: 38px; max-width: 100%; width: auto; object-fit: contain; object-position: left center; }
+    .ph-bar .logo img { height: 44px; max-width: 100%; width: auto; object-fit: contain; object-position: left center; }
 }
 
 /* Reviews are published in full - never clamp or scroll a customer's words. */

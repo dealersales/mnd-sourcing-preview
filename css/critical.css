@@ -17,9 +17,7 @@
 .skip-link:focus{left:0;color:#fff;text-decoration:none}
 @-webkit-keyframes splash-logo-in{from{opacity:0;-webkit-transform:translateY(14px);transform:translateY(14px)}to{opacity:1;-webkit-transform:translateY(0);transform:translateY(0)}}
 @keyframes splash-logo-in{from{opacity:0;-webkit-transform:translateY(14px);transform:translateY(14px)}to{opacity:1;-webkit-transform:translateY(0);transform:translateY(0)}}
-/* Header & footer logo image */
-header[id^=header] .logo img{display:block;height:44px;width:auto}
-@media(max-width: 991.98px){header[id^=header] .logo img{height:34px}}
+/* Header & footer logo image — header size is owned by theme-prestige .ph-bar .logo img */
 .footer-d .logo img{display:inline-block;height:48px;width:auto}
 
 /* Touch targets — footer link lists and the "manufacturers in stock" block were
